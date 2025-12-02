@@ -1,0 +1,17 @@
+Ferramenta para extrair/recriar os packs/containers ZZDATA das versões
+de PlayStation 2 dos jogos de Need for Speed.
+As versões anteriores à 3.0 eu não tenho mais o código fonte. Mas apartir
+da 3.0 a ferramenta foi reescrita com melhorias, principalmente em relação
+a habilidade de extrair os arquivos com seus nomes corretos.
+
+v3.0
+- Compatível com o ZDIR e ZZDATAs de NFS Most Wanted e NFS Carbon (ambos em
+suas versões NTSC e PAL)
+- Habilidade de extrair os arquivos com seus nomes corretos e organizados
+em pastas e subpastas.
+- Permite escolher de qual pack ZZDATA será extraído os arquivos e também
+permite escolher qual ZZDATA será recriado.
+
+v3.1
+- Mantém as funcionalidades da 3.0, mas agora com suporte ao NFS HP2 em
+suas versões PAL e NTSC.
